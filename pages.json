@@ -1,0 +1,80 @@
+{
+	"pages": [
+		{
+			"path": "miniprogram-1/pages/list/list",
+			"style": {
+				"navigationBarTitleText": "账单列表"
+			}
+		},
+		{
+			"path": "miniprogram-1/pages/my/my",
+			"style": {
+				"navigationBarTitleText": "我的"
+			}
+		},
+		{
+			"path": "miniprogram-1/pages/index/index",
+			"style": {
+				"navigationBarTitleText": "记账本"
+			}
+		},
+		{
+			"path": "miniprogram-1/pages/add/add",
+			"style": {
+				"navigationBarTitleText": "添加账单"
+			}
+		},
+		{
+			"path": "miniprogram-1/pages/report/report",
+			"style": {
+				"navigationBarTitleText": "报表统计"
+			}
+		},
+		{
+			"path": "miniprogram-1/pages/add/addType",
+			"style": {
+				"navigationBarTitleText": "添加类别"
+			}
+		},
+		{
+			"path": "miniprogram-1/pages/add/modifyRecord",
+			"style": {
+				"navigationBarTitleText": "修改记录"
+			}
+		}
+	],
+	"tabBar": {
+		"color": "#999999",
+		"selectedColor": "#1296db",
+		"backgroundColor": "#ffffff",
+		"borderStyle": "black",
+		"list": [
+			{
+				"pagePath": "miniprogram-1/pages/list/list",
+				"text": "首页",
+				"iconPath": "static/miniprogram-1/pages/images/home.png",
+				"selectedIconPath": "static/miniprogram-1/pages/images/home_active.png"
+			},
+			{
+				"pagePath": "miniprogram-1/pages/report/report",
+				"text": "报表",
+				"iconPath": "static/miniprogram-1/pages/images/chart.png",
+				"selectedIconPath": "static/miniprogram-1/pages/images/chart_active.png"
+			},
+			{
+				"pagePath": "miniprogram-1/pages/my/my",
+				"text": "我",
+				"iconPath": "static/miniprogram-1/pages/images/user.png",
+				"selectedIconPath": "static/miniprogram-1/pages/images/user_active.png"
+			}
+		],
+		"position": "bottom"
+	},
+	"globalStyle": {
+		"navigationBarTextStyle": "black",
+		"navigationBarTitleText": "记账本",
+		"navigationBarBackgroundColor": "#F8F8F8",
+		"backgroundColor": "#F8F8F8"
+	},
+	"subPackages": []
+}
